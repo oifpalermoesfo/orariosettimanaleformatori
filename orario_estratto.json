@@ -527,7 +527,7 @@
         "NUM": "1",
         "INIZIO": "08:00",
         "FINE": "09:00",
-        "MODULO": "ALTERNANZA SIMULATA-LA GESTIONE OPERATIVA DELL'IMPRESA SIMULATA",
+        "MODULO": "ACCOGLIENZA DEL CLIENTE IN ESTETICA",
         "FORMATORE": "GENUARDI ALESSIA",
         "SUPPLITO": ""
     },
@@ -569,7 +569,7 @@
         "NUM": "2",
         "INIZIO": "09:00",
         "FINE": "10:00",
-        "MODULO": "ALTERNANZA SIMULATA-LA GESTIONE OPERATIVA DELL'IMPRESA SIMULATA",
+        "MODULO": "ACCOGLIENZA DEL CLIENTE IN ESTETICA",
         "FORMATORE": "GENUARDI ALESSIA",
         "SUPPLITO": ""
     },
@@ -695,8 +695,8 @@
         "NUM": "5",
         "INIZIO": "12:00",
         "FINE": "13:00",
-        "MODULO": "SVILUPPO SOSTENIBILE SOCIALE",
-        "FORMATORE": "TRIPOLI PROVVIDENZA",
+        "MODULO": "ALTERNANZA SIMULATA-LA GESTIONE OPERATIVA DELL'IMPRESA SIMULATA",
+        "FORMATORE": "GENUARDI ALESSIA",
         "SUPPLITO": ""
     },
     {
@@ -737,8 +737,8 @@
         "NUM": "6",
         "INIZIO": "13:00",
         "FINE": "14:00",
-        "MODULO": "INFORMATICA E COMPETENZE DIGITALI",
-        "FORMATORE": "PARRINELLO FRANCESCO",
+        "MODULO": "ALTERNANZA SIMULATA-LA GESTIONE OPERATIVA DELL'IMPRESA SIMULATA",
+        "FORMATORE": "GENUARDI ALESSIA",
         "SUPPLITO": ""
     },
     {
@@ -2039,8 +2039,8 @@
         "NUM": "4",
         "INIZIO": "11:00",
         "FINE": "12:00",
-        "MODULO": "DIRITTO",
-        "FORMATORE": "TRIPOLI PROVVIDENZA",
+        "MODULO": "STORIA ED EDUCAZIONE CIVICA",
+        "FORMATORE": "SANICOLA SANTINO",
         "SUPPLITO": ""
     },
     {
@@ -2375,8 +2375,8 @@
         "NUM": "6",
         "INIZIO": "13:00",
         "FINE": "14:00",
-        "MODULO": "PARI OPPORTUNITA' E NON DISCRIMINAZIONE",
-        "FORMATORE": "TRIPOLI PROVVIDENZA",
+        "MODULO": "INFORMATICA E COMPETENZE DIGITALI",
+        "FORMATORE": "PARRINELLO FRANCESCO",
         "SUPPLITO": ""
     },
     {
