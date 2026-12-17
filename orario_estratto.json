@@ -1871,8 +1871,8 @@
         "NUM": "3",
         "INIZIO": "10:00",
         "FINE": "11:00",
-        "MODULO": "COMUNICAZIONE",
-        "FORMATORE": "MICELI ANTONELLA",
+        "MODULO": "LABORATORIO BASE ESTETICA-TRUCCO BASE",
+        "FORMATORE": "FORESTA ROSALIA",
         "SUPPLITO": ""
     },
     {
@@ -5302,8 +5302,8 @@
         "INIZIO": "08:00",
         "FINE": "09:00",
         "MODULO": "PARI OPPORTUNITA' E NON DISCRIMINAZIONE",
-        "FORMATORE": "MICELI ANTONELLA",
-        "SUPPLITO": ""
+        "FORMATORE": "MANGANO DANIELA",
+        "SUPPLITO": "MICELI ANTONELLA"
     },
     {
         "SEDE": "VIA UGO LA MALFA, 101, 90146, Palermo (PA)",
@@ -5371,9 +5371,9 @@
         "NUM": "2",
         "INIZIO": "09:00",
         "FINE": "10:00",
-        "MODULO": "ORIENTAMENTO",
-        "FORMATORE": "MICELI ANTONELLA",
-        "SUPPLITO": ""
+        "MODULO": "PARI OPPORTUNITA' E NON DISCRIMINAZIONE",
+        "FORMATORE": "MANGANO DANIELA",
+        "SUPPLITO": "MICELI ANTONELLA"
     },
     {
         "SEDE": "VIA UGO LA MALFA, 101, 90146, Palermo (PA)",
@@ -5581,9 +5581,9 @@
         "NUM": "4",
         "INIZIO": "11:00",
         "FINE": "12:00",
-        "MODULO": "COMUNICAZIONE E SOCIAL MEDIA",
-        "FORMATORE": "MICELI ANTONELLA",
-        "SUPPLITO": ""
+        "MODULO": "PARI OPPORTUNITA' E NON DISCRIMINAZIONE",
+        "FORMATORE": "MANGANO DANIELA",
+        "SUPPLITO": "MICELI ANTONELLA"
     },
     {
         "SEDE": "VIA UGO LA MALFA, 101, 90146, Palermo (PA)",
@@ -5693,9 +5693,9 @@
         "NUM": "5",
         "INIZIO": "12:00",
         "FINE": "13:00",
-        "MODULO": "COMUNICAZIONE E SOCIAL MEDIA",
-        "FORMATORE": "MICELI ANTONELLA",
-        "SUPPLITO": ""
+        "MODULO": "PARI OPPORTUNITA' E NON DISCRIMINAZIONE",
+        "FORMATORE": "MANGANO DANIELA",
+        "SUPPLITO": "MICELI ANTONELLA"
     },
     {
         "SEDE": "VIA UGO LA MALFA, 101, 90146, Palermo (PA)",
@@ -9222,8 +9222,8 @@
         "INIZIO": "13:00",
         "FINE": "14:00",
         "MODULO": "PARI OPPORTUNITA' E NON DISCRIMINAZIONE",
-        "FORMATORE": "MICELI ANTONELLA",
-        "SUPPLITO": ""
+        "FORMATORE": "MANGANO DANIELA",
+        "SUPPLITO": "MICELI ANTONELLA"
     },
     {
         "SEDE": "VIA UGO LA MALFA, 101, 90146, Palermo (PA)",
